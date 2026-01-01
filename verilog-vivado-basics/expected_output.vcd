@@ -1,0 +1,34 @@
+$date
+	Sun May 19 14:35:55 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module test $end
+$var wire 16 ! led [15:0] $end
+$var reg 16 " sw [15:0] $end
+$scope module dut $end
+$var wire 16 # sw [15:0] $end
+$var wire 16 $ led [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bz0 $
+b0 #
+b0 "
+bz0 !
+$end
+#200
+bz1 !
+bz1 $
+b1 "
+b1 #
+#400
